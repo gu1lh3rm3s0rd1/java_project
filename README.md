@@ -2,6 +2,12 @@
 
 Sistema de apostas de futebol em Java (Maven), com interface Swing.
 
+## Repositorio
+
+Repositorio publico para correcao:
+
+- https://github.com/gu1lh3rm3s0rd1/java_project
+
 ## Requisitos
 
 - Java 11 ou superior
@@ -40,10 +46,17 @@ mvn clean package
 
 ## Executar a aplicacao
 
-O projeto ja define a classe principal no `pom.xml`.
+Opcao recomendada (sem depender de plugin Maven adicional):
 
 ```bash
-mvn exec:java
+mvn -DskipTests clean compile
+java -cp target/classes com.mycompany.projetoapostasfutebol.ProjetoApostasFutebol
+```
+
+Opcao com plugin Maven (se preferir):
+
+```bash
+mvn exec:java -Dexec.mainClass=com.mycompany.projetoapostasfutebol.ProjetoApostasFutebol
 ```
 
 ## Solucao de problemas comuns
@@ -51,6 +64,7 @@ mvn exec:java
 1. Erro "mvn nao e reconhecido":
 - Instale o Maven e adicione o `bin` ao PATH do sistema.
 - Feche e abra o terminal novamente.
+- No Windows, confirme com: `mvn -v`
 
 2. Versao de Java incorreta:
 - Verifique com `java -version`.
