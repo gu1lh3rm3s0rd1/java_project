@@ -1,0 +1,45 @@
+# Maven build output
+/target/
+
+# IDEs and editors
+/.idea/
+*.iml
+/.vscode/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Eclipse
+/.settings/
+/.classpath
+/.project
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Java compiled artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# Test and coverage reports
+/surefire-reports/
+/failsafe-reports/
+/coverage/
+/.jacoco/
+*.exec
